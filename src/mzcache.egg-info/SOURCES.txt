@@ -1,0 +1,8 @@
+README.md
+pyproject.toml
+src/mzcache/__init__.py
+src/mzcache/client.py
+src/mzcache.egg-info/PKG-INFO
+src/mzcache.egg-info/SOURCES.txt
+src/mzcache.egg-info/dependency_links.txt
+src/mzcache.egg-info/top_level.txt

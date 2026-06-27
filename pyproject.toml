@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mzcache"
+version = "0.1.0"
+authors = [
+  { name="Murtaza Baig", email="murtazabaig335@gmail.com" }
+]
+description = "A high-performance, feature-complete native Python client for the C++ mzcache in-memory database engine."
+readme = "README.md"
+requires-python = ">=3.8"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+]
+
+[project.urls]
+"Homepage" = "https://github.com/murtaza335/in-memory-cache-db-cpp.git"
